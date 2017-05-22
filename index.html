@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Morphing</title>
+  <style>
+    body { background: #1e1e2f; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .shape { width: 100px; height: 100px; background: #f368e0; animation: morph 3s infinite; }
+    @keyframes morph {
+      0% { border-radius: 50%; }
+      50% { border-radius: 0; transform: rotate(45deg); }
+      100% { border-radius: 50%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shape"></div>
+</body>
+</html>
